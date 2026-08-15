@@ -368,7 +368,7 @@ function Hero() {
         >
           <div className="h-full w-full overflow-hidden rounded-full bg-gradient-to-br from-[#171d40] to-[#0b0f26]">
             <img
-              src="/src/assets/profile.jpg"
+              src= "/images/profile.jpg"
               alt="M Mahimashree"
               className="h-full w-full object-cover"
             />
