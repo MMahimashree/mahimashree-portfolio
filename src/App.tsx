@@ -488,7 +488,7 @@ function About() {
             </p>
 
             <h3 className="mt-3 font-display text-2xl font-bold text-slate-100 sm:text-3xl">
-              LeetCode 100 Days Badge
+              LeetCode 200 Days Badge
             </h3>
 
             <p className="mt-2 text-sm text-slate-500">
@@ -509,15 +509,15 @@ function About() {
 
           {/* Badge */}
           <div className="flex shrink-0 justify-center md:justify-end">
-            <div className="group relative flex h-32 w-32 items-center justify-center overflow-hidden rounded-3xl border border-cyan-400/20 bg-slate-950/60 p-3 shadow-lg shadow-cyan-500/10 transition-all duration-500 hover:scale-105">
+            <div className="group relative flex h-44 w-44 items-center justify-center overflow-hidden rounded-3xl border border-cyan-400/20 bg-slate-950/60 p-3 shadow-lg shadow-cyan-500/10 transition-all duration-500 hover:scale-105 sm:h-48 sm:w-48">
 
               <img
-                src="/images/leetcode-100-days.png"
-                alt="LeetCode 100 Days Badge"
+                src="/images/200.png"
+                alt="LeetCode 200 Days Badge"
                 className="h-full w-full object-contain"
                 onError={(e) => {
                   console.error(
-                    "Could not load LeetCode badge image: /images/leetcode-100-days.png"
+                    "Could not load LeetCode badge image: /images/200.png"
                   );
                   e.currentTarget.style.display = "none";
                 }}
